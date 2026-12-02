@@ -2,7 +2,7 @@
 
 All notable changes to JobShft are listed here. Versions follow [Semantic Versioning](https://semver.org): a major version change means a user's files or Workbench JSON need migrating.
 
-## 1.0.0 (unreleased)
+## 1.0.0 (2026-12-02)
 
 First public release.
 
